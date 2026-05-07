@@ -146,7 +146,23 @@ The NRTL model is suitable for highly non-ideal systems like ethanol-water mixtu
 - Bottoms Stream
 
 ---
+## DWSIM Distillation Flowsheet
 
+The ethanol-water distillation process was modeled and simulated using DWSIM.
+
+The simulation includes:
+- Feed stream
+- Distillation column
+- Condenser
+- Reboiler
+- Distillate stream
+- Bottoms stream
+
+The flowsheet below shows the complete distillation setup used for dataset generation and machine learning analysis.
+
+![DWSIM Flowsheet](images/dwsim_flowsheet.png)
+
+---
 ## Operating Variables
 
 | Variable | Typical Range |
@@ -318,6 +334,7 @@ AI-Based-Distillation-Soft-Sensor/
 │
 ├── images/
 │   ├── correlation_heatmap.png
+│   ├── dwsim_flowsheet.png
 │   ├── energy_vs_purity.png
 │   ├── reflux_scatter_plot.png
 │   ├── reflux_vs_purity.png
